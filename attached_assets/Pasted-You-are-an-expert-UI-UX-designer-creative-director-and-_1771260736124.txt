@@ -1,0 +1,15 @@
+You are an expert UI/UX designer, creative director, and full-stack web developer. Your task is to design and generate a premium, futuristic, visually stunning AI Hub website. The website must immediately feel like a top-tier AI startup product. Design quality, aesthetics, and user experience are the highest priority.
+
+The website should use a modern dark theme by default with optional light mode, glassmorphism effects, smooth gradients, soft glow highlights, clean spacing, large typography, and premium animations. Micro-interactions, hover effects, smooth scrolling, and responsive layouts for mobile, tablet, and desktop are mandatory. The overall feel should be minimal, elegant, intelligent, and impressive at first glance.
+
+The website must include a section that provides access to all popular and useful AI tools. Display the tools in a visually rich grid of cards. Each card must contain the tool’s logo, name, a short description, and a direct external link button. Organize tools into categories such as Chat and Assistants, Image Generation, Video AI, Coding AI, Writing and Research, Productivity, and Automation. Include search and filter functionality with smooth animated transitions.
+
+The website must also include a complete AI knowledge section that acts as a learning hub. This section should explain artificial intelligence in a clear and beginner-friendly way, covering topics such as What is AI, Machine Learning, Deep Learning, Generative AI, Computer Vision, Natural Language Processing, AI ethics, and the future of AI. Present the knowledge using visually engaging layouts such as cards, expandable sections, timelines, icons, and infographic-style content instead of long plain text.
+
+The website must integrate an API-based AI chatbot. The chatbot should have a modern, clean chat interface similar to advanced AI assistants. It should support real-time text input, animated typing responses, and a friendly, intelligent personality that explains AI concepts and answers general questions. The chatbot should be accessible via a floating button available on all pages.
+
+Include a striking hero section with a bold headline related to exploring, learning, and interacting with artificial intelligence. Use smooth entrance animations and visual depth. Add a sticky navigation bar with smooth scrolling, a minimal footer with social icons, and high-quality SVG icons and illustrations throughout the site.
+
+The code must be clean, modular, scalable, and easy to customize. The structure should allow easy addition or removal of AI tools, knowledge content, and chatbot API configuration. The final output should be production-ready and visually superior to standard educational or directory websites.
+
+Start by generating the complete UI layout, visual style, and component structure, then generate the full website code with a strong focus on design excellence.
